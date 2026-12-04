@@ -90,7 +90,9 @@ SKIP_STATIONS = [
     "ヒストリーチャンネル",
     "メ〜テレNEXT",
     "グリーンチャンネル",
-    "MusicJapan"
+    "MusicJapan",
+    "日本映画専門ｃｈ",
+    "KBS　World"
 ]
 
 # =========================
