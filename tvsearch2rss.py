@@ -92,6 +92,7 @@ SKIP_STATIONS = [
     "グリーンチャンネル",
     "MusicJapan",
     "日本映画専門ｃｈ",
+    "時代劇専門ｃｈ",
     "KBS　World"
 ]
 
